@@ -23,6 +23,8 @@ jobs:
           node-version: 22
 
       - name: Compare original releases with trmregistry.com
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
         run: node .github/scripts/check-releases.mjs
 
       # Also runs if a project failed, to keep the results of the others
