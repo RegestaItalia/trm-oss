@@ -2,14 +2,14 @@
 
 Checks for Code Inspector and ABAP Test Cockpit (ATC) that help to follow the [Clean ABAP](https://github.com/SAP/styleguides/blob/main/clean-abap/CleanABAP.md) style guide.
 
-> This is an unofficial redistribution of [SAP/code-pal-for-abap](https://github.com/SAP/code-pal-for-abap) as a TRM package. It is not maintained or endorsed by the authors of the project. The ABAP code is the one of the upstream tag [`1.17`](https://github.com/SAP/code-pal-for-abap/tree/1.17), without changes.
+> This is an unofficial redistribution of [SAP/code-pal-for-abap](https://github.com/SAP/code-pal-for-abap) as a TRM package. It is not maintained or endorsed by the authors of the project. The ABAP code is the one of the upstream tag [`1.16.3`](https://github.com/SAP/code-pal-for-abap/tree/1.16.3), without changes.
 
 Upstream now calls this edition the legacy version, for local checks on systems from SAP_BASIS 7.40. For remote checks and ABAP Cloud see the [Cloud Edition](https://github.com/SAP/code-pal-for-abap-cloud).
 
 ## Requirements
 
 - SAP_BASIS 7.40 SP 8 or higher
-- SAP Note [2527903](https://launchpad.support.sap.com/#/notes/2527903) (remote analysis, for the check system)
+- SAP Note [2527903](https://launchpad.support.sap.com/#/notes/2527903), latest version, on releases below SAP_BASIS 7.57. If a support package already contains it, download it in `SNOTE` so that TRM can detect it.
 
 ## Install
 
@@ -29,9 +29,9 @@ Run the variant from `SCI`, `SCII` or ATC. Checks can also be configured with pr
 
 ## Documentation
 
-- [Checks](https://github.com/SAP/code-pal-for-abap/blob/1.17/docs/check_documentation.md)
-- [How to configure](https://github.com/SAP/code-pal-for-abap/blob/1.17/pages/how-to-configure.md)
-- [How to execute](https://github.com/SAP/code-pal-for-abap/blob/1.17/pages/how-to-execute.md)
+- [Checks](https://github.com/SAP/code-pal-for-abap/blob/1.16.3/docs/check_documentation.md)
+- [How to configure](https://github.com/SAP/code-pal-for-abap/blob/1.16.3/pages/how-to-configure.md)
+- [How to execute](https://github.com/SAP/code-pal-for-abap/blob/1.16.3/pages/how-to-execute.md)
 
 ## Support
 

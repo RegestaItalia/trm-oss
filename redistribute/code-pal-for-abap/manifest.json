@@ -1,6 +1,6 @@
 {
     "name": "code-pal-for-abap",
-    "version": "1.17.0",
+    "version": "1.16.3",
     "description": "Clean ABAP checks for Code Inspector and ABAP Test Cockpit",
     "website": "https://github.com/SAP/code-pal-for-abap",
     "git": "https://github.com/SAP/code-pal-for-abap",
@@ -28,6 +28,20 @@
                     "release": ">740"
                 }
             ]
-        }
+        },
+        "anyOf": [
+            {
+                "notes": {
+                    "2527903": true
+                }
+            },
+            {
+                "components": {
+                    "SAP_BASIS": {
+                        "release": ">=757"
+                    }
+                }
+            }
+        ]
     }
 }
