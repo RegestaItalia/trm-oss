@@ -1,7 +1,7 @@
 {
     "name": "code-pal-for-abap",
     "version": "1.16.3",
-    "description": "Clean ABAP checks for Code Inspector and ABAP Test Cockpit",
+    "description": "Clean checks for Code Inspector/ABAP Test Cockpit",
     "website": "https://github.com/SAP/code-pal-for-abap",
     "git": "https://github.com/SAP/code-pal-for-abap",
     "license": "Apache-2.0",
