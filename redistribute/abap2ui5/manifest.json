@@ -23,5 +23,20 @@
                 "release": ">=750"
             }
         }
-    }
+    },
+    "postActivities": [
+        {
+            "name": "/ATRM/CL_PA_ACTIVATE_SICF_NODE",
+            "parameters": [
+                {
+                    "name": "URL",
+                    "value": "/sap/bc/z2ui5"
+                },
+                {
+                    "name": "HOSTNAME",
+                    "value": "DEFAULT_HOST"
+                }
+            ]
+        }
+    ]
 }

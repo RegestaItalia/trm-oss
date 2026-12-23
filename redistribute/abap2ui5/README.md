@@ -6,17 +6,13 @@ Build UI5 apps purely in ABAP: one class is one app, with no JavaScript, OData o
 
 ## Requirements
 
-SAP_BASIS 7.50 or higher, on-premise or private cloud. Older releases and ABAP Cloud need other upstream editions (tags `1.153.0-702` and `1.153.0-cloud`), which are not in this package.
+SAP_BASIS 7.50 or higher.
 
 ## Install
 
 ```
 trm install abap2ui5
 ```
-
-Then activate the ICF node `/sap/bc/z2ui5` (transaction `SICF`, *Activate Service*) and open `https://<host>:<port>/sap/bc/z2ui5`.
-
-The constant `Z2UI5_IF_APP=>VERSION` says `1.152.0`: the upstream tag `1.153.0` was set one commit before the version number was raised. The code is the one of 1.153.0.
 
 ## Usage
 
