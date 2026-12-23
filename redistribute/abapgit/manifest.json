@@ -1,0 +1,32 @@
+{
+    "name": "abapgit",
+    "version": "1.134.0",
+    "description": "Git client for ABAP",
+    "website": "https://abapgit.org",
+    "git": "https://github.com/abapGit/abapGit",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "abapGit Contributors"
+        }
+    ],
+    "keywords": [
+        "git",
+        "abapgit",
+        "version-control",
+        "devops"
+    ],
+    "engines": {
+        "components": {
+            "SAP_BASIS": [
+                {
+                    "release": "702",
+                    "sp": ">=8"
+                },
+                {
+                    "release": ">702"
+                }
+            ]
+        }
+    }
+}

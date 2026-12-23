@@ -1,0 +1,19 @@
+{
+    "name": "abap-to-json",
+    "version": "21.0.0",
+    "description": "ABAP to JSON serializer and deserializer",
+    "website": "https://github.com/SAP/abap-to-json",
+    "git": "https://github.com/SAP/abap-to-json",
+    "license": "Apache-2.0",
+    "authors": [
+        {
+            "name": "SAP SE or an SAP affiliate company and abap-to-json contributors"
+        }
+    ],
+    "keywords": [
+        "json",
+        "serializer",
+        "deserializer",
+        "parser"
+    ]
+}

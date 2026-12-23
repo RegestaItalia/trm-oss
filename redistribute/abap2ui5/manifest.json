@@ -1,0 +1,27 @@
+{
+    "name": "abap2ui5",
+    "version": "1.153.0",
+    "description": "Build UI5 apps purely in ABAP",
+    "website": "https://www.abap2ui5.org",
+    "git": "https://github.com/abap2UI5/abap2UI5",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "abap2UI5 contributors"
+        }
+    ],
+    "keywords": [
+        "ui5",
+        "sapui5",
+        "openui5",
+        "fiori",
+        "web"
+    ],
+    "engines": {
+        "components": {
+            "SAP_BASIS": {
+                "release": ">=750"
+            }
+        }
+    }
+}

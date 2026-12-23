@@ -1,0 +1,26 @@
+{
+    "name": "abap2xlsx",
+    "version": "7.16.0",
+    "description": "Read and generate Excel spreadsheets with ABAP",
+    "website": "https://abap2xlsx.github.io/abap2xlsx/",
+    "git": "https://github.com/abap2xlsx/abap2xlsx",
+    "license": "Apache-2.0",
+    "authors": [
+        {
+            "name": "abap2xlsx contributors"
+        }
+    ],
+    "keywords": [
+        "excel",
+        "xlsx",
+        "spreadsheet",
+        "export"
+    ],
+    "engines": {
+        "components": {
+            "SAP_BASIS": {
+                "release": ">=702"
+            }
+        }
+    }
+}

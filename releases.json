@@ -1,0 +1,7 @@
+{
+    "abap-to-json": { "baseline": "21.0.0" },
+    "abap2ui5": { "baseline": "1.153.0" },
+    "abap2xlsx": { "baseline": "7.16.0" },
+    "abapgit": { "baseline": "1.134.0" },
+    "code-pal-for-abap": { "baseline": "1.17.0" }
+}
