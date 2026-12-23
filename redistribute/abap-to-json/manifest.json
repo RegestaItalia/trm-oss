@@ -15,5 +15,12 @@
         "serializer",
         "deserializer",
         "parser"
-    ]
+    ],
+    "engines": {
+        "components": {
+            "SAP_BASIS": {
+                "release": ">=702"
+            }
+        }
+    }
 }

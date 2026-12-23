@@ -8,7 +8,11 @@ The TRM version `21.0.0` is the upstream release `v21`, which matches patch leve
 
 ## Requirements
 
-The upstream sources disagree: the README asks for SAP_BASIS 7.57 or higher to install with abapGit, the [documentation](https://github.com/SAP/abap-to-json/blob/v21/docs/basic.md#supported-sap_basis-releases) says the code was tested from 7.00. This package doesn't enforce a release.
+SAP_BASIS 7.02 or higher.
+
+On 7.02 and 7.31 the kernel must also support `CALL TRANSFORMATION id` for JSON (kernel patch 116, SAP Notes [1648418](https://launchpad.support.sap.com/#/notes/1648418) and [1650141](https://launchpad.support.sap.com/#/notes/1650141)). TRM can't check the kernel: without this support, strings with escaped characters may be deserialized as empty, with no error.
+
+The upstream sources disagree on the minimum release: the README asks for SAP_BASIS 7.57 or higher to install with abapGit, the [documentation](https://github.com/SAP/abap-to-json/blob/v21/docs/basic.md#supported-sap_basis-releases) says the code was tested from 7.00. This package requires 7.02 because the code of this version uses syntax and a JSON transformation that 7.00 doesn't have.
 
 ## Install
 
